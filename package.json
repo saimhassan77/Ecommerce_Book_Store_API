@@ -1,0 +1,19 @@
+{
+  "name": "bookstore-api",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "mudasir",
+  "type": "module",
+  "main": "app.js",
+  "scripts": {
+    "dev": "nodemon -r dotenv/config --experimental-json-modules app.js"
+  },
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "mongodb": "^7.2.0",
+    "mongoose": "^9.6.2",
+    "nodemon": "^3.1.14"
+  }
+}
