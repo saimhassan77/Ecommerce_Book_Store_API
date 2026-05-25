@@ -3,13 +3,14 @@
   "version": "1.0.0",
   "description": "",
   "license": "ISC",
-  "author": "mudasir",
+  "author": "saim hassan",
   "type": "module",
   "main": "app.js",
   "scripts": {
     "dev": "nodemon -r dotenv/config --experimental-json-modules app.js"
   },
   "dependencies": {
+    "cors": "^2.8.6",
     "dotenv": "^17.4.2",
     "express": "^5.2.1",
     "mongodb": "^7.2.0",
